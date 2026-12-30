@@ -50,11 +50,14 @@ I'm an undergraduate Computer Science student passionate about programming, prob
 
 🌐 Connect With Me
 
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)" (YOUR_LINKEDIN_PROFILE_URL)
-
-""GitHub" (https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)" (https://github.com/kartikydv1)
-
----
+<p align="left">
+<a href="https://www.linkedin.com/in/kartik-yadav-8b5b7641a/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/kartikydv1" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+</p>
 
 ⭐ Thanks for visiting my profile!
 
